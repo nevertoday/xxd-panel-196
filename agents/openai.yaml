@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 196"
-  short_description: "俯视几何抽象人物：把照片里的人从正上方画成圆形、胶囊形组成的扁平几何人物，配色明快"
+  short_description: "拖浅影的小人·鸟瞰视角·唱片封套：把照片里的人从正上方画成圆形、胶囊形组成的扁平几何人物，配色明快"
   default_prompt: "Use $xxd-panel-196 to turn my photo into Top-down Geometric Figure Vignette artwork."
