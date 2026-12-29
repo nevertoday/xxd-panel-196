@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 196｜Top-down Geometric Figure Vignette: redraws the people in a photo as minimal geometric figures seen from directly above — heads, bodies, clothes and limbs compressed into circles, ovals, half-circles, capsules and a few organic colour blocks that keep each person's identity, pose and direction — in flat colour with no modelled shading, each with a faint soft shadow beneath. The small figures sit off-centre, scattered or cropped in wide empty space, coloured with the brightest hues of the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach pink) on clean warm white, with a few small, light words. The style is built around human figures. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-196 or asks for top-down, bird's-eye geometric or Bauhaus-like figure illustration from a photo of people.",
+  "skill_description": "XXD Panel 196｜Small Figure, Pale Shadow · Bird's-Eye View · Record Sleeve: redraws the people in a photo as minimal geometric figures seen from directly above — heads, bodies, clothes and limbs compressed into circles, ovals, half-circles, capsules and a few organic colour blocks that keep each person's identity, pose and direction — in flat colour with no modelled shading, each with a faint soft shadow beneath. The small figures sit off-centre, scattered or cropped in wide empty space, coloured with the brightest hues of the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach pink) on clean warm white, with a few small, light words. The style is built around human figures. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-196 or asks for top-down, bird's-eye geometric or Bauhaus-like figure illustration from a photo of people.",
   "short_description": "拖浅影的小人·鸟瞰视角·唱片封套：把照片里的人从正上方画成圆形、胶囊形组成的扁平几何人物，配色明快",
   "zh-CN": {
     "name": "拖浅影的小人·鸟瞰视角·唱片封套",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Top-down Geometric Figure Vignette",
+    "name": "Small Figure, Pale Shadow · Bird's-Eye View · Record Sleeve",
+    "old_name": "Top-down Geometric Figure Vignette",
+    "open": "A small figure with a faint shadow sits on a warm off-white background, with just half a railing or the end of a bench nearby. The whole scene is seen from above, with even the rainy night washed into bright, flat blocks of colour.",
+    "points": [
+      {
+        "title": "Pale blue puddles tell the rain's story",
+        "text": "In the rainy-night convenience-store picture, the wet neon street becomes a few round puddles in pale blue and pink at the person's feet, with the person and bicycle reflected clearly in them. There isn't a single raindrop in the image; those puddles and their reflections are enough to show the ground has just been drenched by rain.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "A little goldfish contradicts the headline",
+        "text": "In the waiting-at-the-station picture, the English words at the upper left talk about people who travel alone; on the blue-grey bench, beside the person, there's also a round fishbowl with a bright orange goldfish swimming inside. The headline speaks earnestly about travelling alone, but the picture adds a fish passenger, putting the words and image at odds.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "The order matters: set the “bird's-eye view” first, then clear away the background and add a faint shadow. Once the view shifts overhead, the open space around the subject reads as the ground, so the objects and soft shadows sit naturally on it without needing a wall or sky behind them.",
+    "trick_prompt": "High-angle bird's-eye view, flat-colour-block illustration, clear the background, leave only the main subject and one or two objects on a pale ground, use geometric shapes and soft faint shadows to suggest the ground, brighten the original image's light, lively colours, add small text in the corners.",
+    "when": "Everyday photos with one person and one or two objects, even with a busy background: waiting on a platform, parking a bike outside a convenience store, or checking a phone in the rain.",
     "tagline": "Looks down on the people in a photo and redraws them as flat geometric figures made of circles and capsules.",
     "look": "The people in your photo are seen from above, their heads, bodies, clothes and limbs compressed into circles, ovals, half-circles, capsules and a few organic colour blocks, keeping only what shows who they are, what they are doing and how they carry themselves. Everything is flat colour with no shading to model form, and each figure has a very faint soft shadow beneath it, so it seems to float slightly. The figures are small and can be scattered, off-centre or against an edge, with wide empty space around them. Colours are the brightest in the photo, such as sky blue, lake teal, fresh green, warm yellow, coral orange and peach pink, on clean warm white, with a few small words in the corners of the whitespace.",
     "traits": ["Top-down view", "Geometric figures", "Flat colour", "Soft shadows", "Bright palette"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "俯瞰の幾何学人物小品",
-    "tagline": "写真の人物を真上から見下ろし、円とカプセル形でできた平面の幾何学人物に描き直します。",
+    "name": "淡い影を引く人・鳥瞰視点・レコードジャケット",
+    "old_name": "俯瞰の幾何学人物小品",
+    "open": "淡い影を引く人が生成り色の背景に描かれ、そばにはガードレールの一部か、ベンチの一部だけが残っています。画面全体を高いところから見下ろした構図で、雨の夜まで明るいフラットな色面に変えています。",
+    "points": [
+      {
+        "title": "淡い青の水たまりが雨を語る",
+        "text": "雨の夜のコンビニの絵では、濡れたネオンの路面が、足元の淡い青やピンクの丸い水たまりに変わっています。人と自転車の映り込みが、その中にはっきり見えます。雨の線を1本も描かなくても、この映り込みのある色面だけで、地面が雨に濡れたばかりだと伝わります。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "小さな金魚が大きな文字に逆らう",
+        "text": "駅のホームで電車を待つ絵では、左上の英文が、ひとりで旅する人もいると語っています。青みがかった灰色のベンチには人が座り、その右側には丸い金魚鉢が置かれ、中には鮮やかなオレンジ色の小さな金魚が泳いでいます。大きな文字はひとり旅をまじめに語っていますが、絵には魚の乗客までいて、文字と絵が正反対のことを言っています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "描く順番が大切です。まず「俯瞰視点」を決めてから、背景を消して淡い影を足します。俯瞰にすると、周囲の余白がそのまま地面になり、物と淡い影をそこに落ち着かせられます。後ろの壁や空を描き込む必要もありません。",
+    "trick_prompt": "高い位置から見下ろしたフラットな色面のイラスト。背景をなくし、淡い地色の上には主役と1、2個の小物だけを残す。幾何学的な面と柔らかな淡い影で地面を表し、元の写真の明るい色をさらに引き立てる。画面の隅に小さな文字を添える。",
+    "when": "人が1人で、物が1、2個写った日常の写真に。背景が雑然としていても使えます。駅のホームで電車を待つ場面、コンビニの駐輪場、雨の日にスマートフォンを見る場面など。",
+    "tagline": "写真の人物を真俯瞰で捉え、円とカプセル形の平らな幾何学模様で描き直します。",
     "look": "写真の人物を俯瞰で捉え、頭、体、服、手足を円、楕円、半円、カプセル形とわずかな有機的な色面に圧縮し、その人だとわかる特徴、動き、雰囲気だけを残します。画面はすべて平らな色面で、陰影で立体をつくらず、人物の下にはごく淡い柔らかな影があって少し浮いて見えます。人物は小さく、散らしたり、中心から外したり、端に寄せたりでき、周りには大きな余白をとります。色は写真の中でいちばん明るい空色、湖の青緑、若葉色、暖かな黄、コーラルオレンジ、ピーチピンクを澄んだ温かな白に合わせ、文字は余白の隅に小さく数語置きます。",
-    "traits": ["俯瞰の視点", "幾何学の人物", "平らな色面", "柔らかな影", "明るい配色"],
+    "traits": ["俯瞰視点", "幾何学的な人物", "フラットな色面", "柔らかな影", "明るい配色"],
     "good": [
       "人物の動きがはっきりした写真：散歩、自転車、芝生に寝転ぶ、ダンス",
       "数人の関係が見える場面：並んで歩く二人、家族のピクニック、校庭の数人",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "탑뷰 기하학 인물 소품",
-    "tagline": "사진 속 사람들을 바로 위에서 내려다보며 원과 캡슐 모양으로 된 평면 기하 인물로 다시 그립니다.",
+    "name": "옅은 그림자를 드리운 사람 · 조감 시점 · 음반 재킷",
+    "old_name": "탑뷰 기하학 인물 소품",
+    "open": "옅은 그림자를 드리운 사람이 미색 바탕 위에 있고, 곁에는 난간 반쪽이나 벤치 한 토막만 남아 있어요. 그림 전체를 높은 곳에서 내려다보니 비 오는 밤마저 밝고 평면적인 색면으로 바뀌어요.",
+    "points": [
+      {
+        "title": "연한 파란 웅덩이가 비 오는 날을 보여 줘요",
+        "text": "비 오는 밤 편의점 그림에서는 젖은 네온 도로가 발밑의 연한 파란색과 연분홍색 둥근 웅덩이 몇 개로 표현됐고, 사람과 자전거의 모습이 그 안에 또렷이 비쳐요. 빗줄기는 한 가닥도 그리지 않았는데, 반사가 담긴 색면만으로 바닥이 방금 비에 젖었다는 걸 알 수 있어요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "작은 금붕어가 큰 글자에 딴지를 걸어요",
+        "text": "역 승강장에서 기다리는 그림에는 왼쪽 위에 누군가 혼자 여행한다는 뜻의 문구가 있어요. 청회색 벤치에는 사람이 앉아 있고, 오른쪽에는 둥근 어항 하나가 있고, 그 안에는 선명한 주황색 금붕어 한 마리가 헤엄쳐요. 큰 글씨는 혼자 떠나는 여행을 진지하게 이야기하는데, 그림에는 물고기까지 승객처럼 더해져 글과 그림이 곧바로 반대 말을 해요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "그리는 순서가 중요해요. 먼저 '조감 시점'을 정하고, 그다음 배경을 덜어 내고 옅은 그림자를 더해요. 시점을 조감으로 올리면 주변의 빈 공간이 그대로 바닥이 돼요. 물건과 옅은 그림자가 그 위에 안정적으로 놓여, 뒤쪽의 벽이나 하늘을 애써 설명하지 않아도 돼요.",
+    "trick_prompt": "높은 각도에서 내려다본 평면 색면 일러스트, 배경 비우기, 밝은 바탕에 주인공과 물건 한두 개만 남기기, 기하학적 면과 부드럽고 옅은 그림자로 바닥 표현하기, 원본의 밝고 경쾌한 색을 한층 밝게 살리기, 가장자리에 작은 글자 배치하기",
+    "when": "한 사람과 물건 한두 개가 담긴 일상 사진에 써요. 배경이 아무리 복잡해도 괜찮아요. 플랫폼에서 기차를 기다리거나, 편의점 앞에 자전거를 세우거나, 비 오는 날 휴대전화를 보는 장면에 잘 맞아요.",
+    "tagline": "사진 속 사람을 정수리 바로 위에서 내려다본 모습으로, 원과 캡슐 모양으로 이루어진 평면적인 기하학 인물로 그려요.",
     "look": "사진 속 사람들을 위에서 내려다본 시점으로 옮기고, 머리, 몸, 옷, 팔다리를 원, 타원, 반원, 캡슐 모양과 약간의 유기적 색면으로 압축해 누구인지, 무엇을 하는지, 어떤 분위기인지 알 수 있는 특징만 남깁니다. 화면은 모두 평평한 색면이고 명암으로 형태를 만들지 않으며, 인물 아래에는 아주 옅고 부드러운 그림자가 있어 살짝 떠 보입니다. 인물은 작고, 흩어지거나 중심에서 비켜나거나 가장자리에 붙을 수 있으며, 둘레에는 넓은 여백을 둡니다. 색은 사진에서 가장 밝은 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄 오렌지, 복숭아 분홍을 맑고 따뜻한 흰색과 맞추고, 글자는 여백 모서리에 작게 몇 개 둡니다.",
-    "traits": ["탑뷰 시점", "기하 인물", "평면 색면", "부드러운 그림자", "밝은 배색"],
+    "traits": ["조감 시점", "기하학적 인물", "평면 채색", "부드러운 그림자", "밝고 경쾌한 색감"],
     "good": [
       "사람의 동작이 분명한 사진: 산책, 자전거, 잔디에 눕기, 춤",
       "몇 사람 사이의 관계가 보이는 장면: 나란히 걷는 두 사람, 가족 피크닉, 운동장의 몇 사람",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مشهد أشخاص هندسي من الأعلى",
-    "tagline": "ينظر إلى الأشخاص في الصورة من الأعلى ويعيد رسمهم أشكالاً هندسية مسطحة من دوائر وكبسولات.",
+    "name": "شخصية صغيرة بظل باهت · منظور عين الطائر · غلاف أسطوانة موسيقية",
+    "old_name": "مشهد أشخاص هندسي من الأعلى",
+    "open": "يظهر شخص بظل خفيف على خلفية بلون عاجي، ولا يحيط به سوى نصف حاجز أو جزء من مقعد. تُرى اللوحة كلها من الأعلى، وقد صيغ حتى مشهد ليلة المطر في مساحات لونية مسطحة ومضيئة.",
+    "points": [
+      {
+        "title": "برك زرقاء فاتحة تحكي عن المطر",
+        "text": "في مشهد المتجر الصغير في ليلة ممطرة، تتحول انعكاسات أضواء النيون على الطريق المبللة إلى بضع برك مستديرة بلون أزرق فاتح ووردي فاتح عند القدمين، وتظهر فيها بوضوح انعكاسات الشخص والدراجة. لا تضيف اللوحة حتى خيط مطر واحداً؛ تكفي هذه المساحات اللونية ذات الانعكاسات ليُفهم أن الأرض ابتلّت للتو.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "سمكة ذهبية تعاكس العنوان",
+        "text": "في مشهد انتظار القطار على الرصيف، تتحدث كلمات إنجليزية في أعلى اليسار عن أناس يسافرون وحدهم. وعلى المقعد الطويل ذي اللون الرمادي المزرق يجلس شخص، وإلى يمينه حوض سمك دائري تسبح فيه سمكة ذهبية صغيرة بلون برتقالي زاهٍ. يقول العنوان إن بعض الناس يسافرون وحدهم، لكن اللوحة تضيف سمكةً بوصفها راكباً، فتبدو الصورة وكأنها تردّ على الكلمات فوراً.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "ترتيب العمل مهم: حدّد «منظور عين الطائر» أولاً، ثم احذف الخلفية وأضف ظلاً خفيفاً. حين ترتفع زاوية النظر إلى منظور علوي، تصبح المساحة الفارغة المحيطة أرضيةً للرسم، فتستقر الأشياء وظلالها عليها من دون الحاجة إلى وصف الجدار والسماء خلفها.",
+    "trick_prompt": "رسم توضيحي مسطح من زاوية عالية، بمنظور علوي، بخلفية فارغة، أرضية فاتحة لا يظهر عليها سوى الشخصية الرئيسية وغرض أو غرضين، كتل هندسية وظلال فاتحة ناعمة توضّح الأرض، ألوان الصورة الأصلية أكثر إشراقاً وحيوية، ونص صغير عند الأطراف.",
+    "when": "صور يومية لشخص واحد مع غرض أو غرضين، مهما كانت الخلفية مزدحمة: انتظار القطار على الرصيف، إيقاف الدراجة عند متجر صغير، أو النظر إلى الهاتف في يوم ممطر.",
+    "tagline": "يعيد رسم الشخص في الصورة من منظور علوي كشخصية هندسية مسطحة مؤلفة من دوائر وأشكال كبسولية.",
     "look": "يُرى الأشخاص في صورتك من فوق، وتُضغط رؤوسهم وأجسامهم وثيابهم وأطرافهم في دوائر وأشكال بيضوية وأنصاف دوائر وكبسولات وقليل من الكتل اللونية العضوية، ولا يبقى إلا ما يدل على هويتهم وحركتهم وهيئتهم. كل شيء بألوان مسطحة من دون تظليل يجسّم الشكل، وتحت كل شخص ظل ناعم باهت جداً يجعله يبدو طافياً قليلاً. الأشخاص صغار، يمكن أن يتفرقوا أو يبتعدوا عن المركز أو يلامسوا الحافة، مع فراغ واسع حولهم. الألوان أزهى ما في الصورة، مثل الأزرق السماوي وفيروزي البحيرة والأخضر الغض والأصفر الدافئ والبرتقالي المرجاني والوردي الخوخي، فوق أبيض دافئ نقي، مع كلمات صغيرة قليلة في زوايا الفراغ.",
-    "traits": ["منظور علوي", "أشخاص هندسيون", "ألوان مسطحة", "ظلال ناعمة", "ألوان زاهية"],
+    "traits": ["منظور من الأعلى", "شخصية هندسية", "مساحات لونية مسطحة", "ظلال ناعمة", "ألوان زاهية"],
     "good": [
       "صور أشخاص في حركة واضحة: المشي، ركوب الدراجة، الاستلقاء على العشب، الرقص",
       "مشاهد فيها علاقة بين عدد قليل من الناس: اثنان جنباً إلى جنب، نزهة عائلية، بضعة أشخاص في ملعب",

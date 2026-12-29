@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 196｜Top-down Geometric Figure Vignette
+# XXD Panel 196｜Small Figure, Pale Shadow · Bird's-Eye View · Record Sleeve
 
 **Looks down on the people in a photo and redraws them as flat geometric figures made of circles and capsules.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A small figure with a faint shadow sits on a warm off-white background, with just half a railing or the end of a bench nearby. The whole scene is seen from above, with even the rainy night washed into bright, flat blocks of colour.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Pale blue puddles tell the rain&#x27;s story"><br><strong>Pale blue puddles tell the rain's story</strong><br>In the rainy-night convenience-store picture, the wet neon street becomes a few round puddles in pale blue and pink at the person's feet, with the person and bicycle reflected clearly in them. There isn't a single raindrop in the image; those puddles and their reflections are enough to show the ground has just been drenched by rain.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A little goldfish contradicts the headline"><br><strong>A little goldfish contradicts the headline</strong><br>In the waiting-at-the-station picture, the English words at the upper left talk about people who travel alone; on the blue-grey bench, beside the person, there's also a round fishbowl with a bright orange goldfish swimming inside. The headline speaks earnestly about travelling alone, but the picture adds a fish passenger, putting the words and image at odds.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The order matters: set the “bird's-eye view” first, then clear away the background and add a faint shadow. Once the view shifts overhead, the open space around the subject reads as the ground, so the objects and soft shadows sit naturally on it without needing a wall or sky behind them.
+
+Copy this line:
+
+> High-angle bird's-eye view, flat-colour-block illustration, clear the background, leave only the main subject and one or two objects on a pale ground, use geometric shapes and soft faint shadows to suggest the ground, brighten the original image's light, lively colours, add small text in the corners.
+
+**When to use it:** Everyday photos with one person and one or two objects, even with a busy background: waiting on a platform, parking a bike outside a convenience store, or checking a phone in the rain.
+
+**Formerly:** Top-down Geometric Figure Vignette<br>**Keywords:** Top-down view · Geometric figures · Flat colour · Soft shadows · Bright palette
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 196 prompt.
 
-- **What it looks like:** The people in your photo are seen from above, their heads, bodies, clothes and limbs compressed into circles, ovals, half-circles, capsules and a few organic colour blocks, keeping only what shows who they are, what they are doing and how they carry themselves. Everything is flat colour with no shading to model form, and each figure has a very faint soft shadow beneath it, so it seems to float slightly. The figures are small and can be scattered, off-centre or against an edge, with wide empty space around them. Colours are the brightest in the photo, such as sky blue, lake teal, fresh green, warm yellow, coral orange and peach pink, on clean warm white, with a few small words in the corners of the whitespace.
-- **Keywords:** Top-down view · Geometric figures · Flat colour · Soft shadows · Bright palette
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
